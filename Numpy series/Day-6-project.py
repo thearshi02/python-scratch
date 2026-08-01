@@ -1,0 +1,15 @@
+import numpy as np
+
+marks=np.array([75,48,90,37,56,98,76,54])
+print(f"Dataset:{marks}")
+print(f"total marks: {np.sum(marks)}")
+print(f"Average marks: {np.mean(marks)}")
+print(f"Highest marks:{np.max(marks)}")
+print(f"lowest marks: {np.min(marks)}")
+print(f"Median : {np.median(marks)}")
+print(f"Standard DEviation: {np.std(marks)}")
+print(f"Sorted marks:{np.sort(marks)}")
+print(f"Marks above 70: {marks[marks>70]}")
+print(f"Marks after grace:{marks+5}")
+print(f"Marks below average:{marks[marks<np.mean(marks)]}")
+print(f"variance:{np.var(marks)}")
